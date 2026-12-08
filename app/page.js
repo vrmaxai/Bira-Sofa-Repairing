@@ -56,7 +56,7 @@ const CLIENT_CONFIG = {
     "https://www.google.com/maps/search/?api=1&query=Bira+Sofa+Repairing+Zone+No+08+Centre+Rd+Birsanagar+Jamshedpur+Jharkhand+831004",
   // 8 Quick Actions (Kisi bhi link ko khali "" rakhne par uska button apne aap hide ho jayega)
   instagramUrl: "",
-  facebookUrl: "",
+  facebookUrl: "https://www.facebook.com/share/1Dh4jF59c6/",
   websiteUrl: "https://birasofahouse.com/",
   googlePageUrl:
     "https://www.google.com/maps/place/?q=place_id:ChIJqXhABcjj9TkREjPSW8zR_gg",
